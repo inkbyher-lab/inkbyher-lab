@@ -1,4 +1,5 @@
 ## Hi there👋 am mia
+[![GitHub Streak](https://github-streak-bijay-shre-stha.vercel.app/api/streak-image?username=inkbyher-lab&theme=default)](https://github-streak-bijay-shre-stha.vercel.app/inkbyher-lab)
 
 I love building and configuring complex systems.
 
